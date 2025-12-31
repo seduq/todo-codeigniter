@@ -1,0 +1,42 @@
+<?php
+namespace App\Database\Migrations;
+
+use CodeIgniter\Database\Migration;
+
+class TodoMigration extends Migration
+{
+    public function up()
+    {
+        $this->forge->addField([
+            'id' => [
+                'type' => 'INT',
+                'constraint' => 5,
+                'unsigned' => true,
+                'auto_increment' => true,
+            ],
+            'task' => [
+                'type' => 'VARCHAR',
+                'constraint' => '255',
+            ],
+            'is_completed' => [
+                'type' => 'BOOLEAN',
+                'default' => false,
+            ],
+            'created_at' => [
+                'type' => 'DATETIME',
+                'null' => true,
+            ],
+            'updated_at' => [
+                'type' => 'DATETIME',
+                'null' => true,
+            ],
+        ]);
+        $this->forge->addKey('id', true);
+        $this->forge->createTable('todos');
+    }
+
+    public function down()
+    {
+        $this->forge->dropTable('todos');
+    }
+}

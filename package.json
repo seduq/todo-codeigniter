@@ -1,0 +1,39 @@
+{
+  "name": "todo-codeigniter",
+  "version": "0.0.1",
+  "author": "Seduq Tempest",
+  "description": "Dashboard administrativo para visualização de saldos no arranjo de pagamentos da Fanbase.",
+  "scripts": {
+    "lint": "eslint public/js/**/*.js",
+    "lint:fix": "eslint public/js/**/*.js --fix",
+    "format": "prettier --write \"public/js/**/*.js\" \"src/**/*.php\"",
+    "format:check": "prettier --check s\"public/js/**/*.js\" \"src/**/*.php\"",
+    "check": "npm run lint && npm run format:check",
+    "build": "webpack",
+    "watch": "webpack --watch",
+    "start": "docker compose up -d",
+    "down": "docker compose down",
+    "stop": "docker compose stop"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.28.5",
+    "@babel/preset-env": "^7.28.5",
+    "@eslint/js": "^9.39.1",
+    "@prettier/plugin-php": "^0.24.0",
+    "@types/bootstrap": "^5.2.10",
+    "@types/jquery": "^3.5.33",
+    "babel-loader": "^10.0.0",
+    "css-loader": "^7.1.2",
+    "css-minimizer-webpack-plugin": "^7.0.4",
+    "eslint": "^9.39.1",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-import": "^2.32.0",
+    "eslint-plugin-prettier": "^5.5.4",
+    "globals": "^16.5.0",
+    "mini-css-extract-plugin": "^2.9.4",
+    "prettier": "^3.6.2",
+    "terser-webpack-plugin": "^5.3.16",
+    "webpack": "^5.104.1",
+    "webpack-cli": "^6.0.1"
+  }
+}

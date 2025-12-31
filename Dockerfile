@@ -43,3 +43,6 @@ COPY . /var/www/html
 
 # Set permissions for writable directory
 RUN chown -R www-data:www-data /var/www/html/writable
+
+# Inicie o Apache como comando principal do container
+CMD ["apache2-foreground"]
