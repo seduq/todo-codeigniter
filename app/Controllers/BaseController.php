@@ -45,12 +45,4 @@ abstract class BaseController extends Controller
     // Preload any models, libraries, etc, here.
     // $this->session = service('session');
   }
-
-  protected function render($view, $data = [])
-  {
-    $data['title'] = $data['title'] ?? 'Todo App';
-    return view('templates/header', $data) .
-      view($view, $data) .
-      view('templates/footer', $data);
-  }
 }

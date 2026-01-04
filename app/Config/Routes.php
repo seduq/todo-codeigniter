@@ -9,5 +9,9 @@ use App\Controllers\TodoController;
  * @var RouteCollection $routes
  */
 $routes->get('/', [Home::class, 'index']);
-$routes->resource('todos', ['controller' => TodoController::class]);
+$routes->resource('todos', [
+  'namespace' => '',
+  'controller' => TodoController::class,
+]);
+$routes->post('todos/(:segment)/complete', [TodoController::class, 'complete']);
 $routes->get('(:segment)', [Pages::class, 'view']);

@@ -11,10 +11,6 @@ class Pages extends BaseController
       throw new PageNotFoundException($page);
     }
 
-    $data['title'] = ucfirst($page);
-
-    return view('templates/header', $data) .
-      view('pages/' . $page) .
-      view('templates/footer', $data);
+    return view('pages/' . $page);
   }
 }
